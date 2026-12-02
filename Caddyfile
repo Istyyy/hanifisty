@@ -1,6 +1,6 @@
 # Ganti example.com dengan domain asli Anda sebelum menjalankan di VPS.
 # Caddy akan mengurus sertifikat HTTPS (Let's Encrypt) secara otomatis.
-example.com {
+hanifisty.web.id {
   encode zstd gzip
   reverse_proxy web:3000
 }
