@@ -1,0 +1,121 @@
+import type { Dictionary } from "./types";
+
+export const id: Dictionary = {
+  meta: {
+    titleTemplate: "%s — hanifisty",
+    defaultTitle: "hanifisty — DevOps & IT Support",
+    description:
+      "Portofolio personal hanifisty, spesialis DevOps dan IT Support yang berfokus pada automasi infrastruktur, Linux VPS, Docker, keamanan jaringan, dan dukungan teknis andal.",
+  },
+  nav: {
+    home: "Beranda",
+    projects: "Proyek",
+    about: "Tentang",
+    contact: "Kontak",
+    openMenu: "Buka menu navigasi",
+    closeMenu: "Tutup menu navigasi",
+    toggleTheme: "Ganti tema terang/gelap",
+  },
+  hero: {
+    badge: "Tersedia untuk proyek infrastruktur & dukungan IT",
+    greeting: "Halo, saya",
+    role: "DevOps & IT Support",
+    tagline:
+      "Menjaga sistem tetap stabil, otomatis, dan aman—mulai dari orkestrasi container di VPS, pipeline CI/CD, hingga troubleshooting jaringan dan perangkat pengguna.",
+    ctaProjects: "Lihat Proyek",
+    ctaContact: "Hubungi Saya",
+    avatarAlt: "Ilustrasi profil hanifisty sebagai DevOps dan IT Support",
+  },
+  aboutSection: {
+    eyebrow: "Tentang Singkat",
+    title: "Infrastruktur andal, deployment rapi, dan dukungan cepat",
+    readMore: "Selengkapnya tentang saya",
+  },
+  skillsSection: {
+    eyebrow: "Keahlian Teknis",
+    title: "Stack & Kompetensi Utama",
+    subtitle: "Perangkat dan keahlian yang saya gunakan untuk menjaga operasional sistem tetap optimal.",
+  },
+  projectsSection: {
+    eyebrow: "Karya Pilihan",
+    title: "Proyek Unggulan",
+    subtitle: "Studi kasus pilihan mengenai masalah nyata, pendekatan teknis, dan dampaknya.",
+    viewAll: "Lihat semua proyek",
+    featuredBadge: "Unggulan",
+  },
+  ctaSection: {
+    title: "Mari berkolaborasi di proyek berikutnya",
+    description:
+      "Punya ide produk, kebutuhan tim engineering, atau ingin berdiskusi teknis? Pintu kotak masuk selalu terbuka.",
+    button: "Kirim Pesan",
+  },
+  githubWidget: {
+    title: "Aktivitas GitHub",
+    repos: "Repositori",
+    followers: "Pengikut",
+    stars: "Total Bintang",
+    viewProfile: "Buka GitHub",
+  },
+  projectsPage: {
+    title: "Semua Proyek",
+    description:
+      "Kumpulan studi kasus seputar infrastruktur server, automasi deployment, pemantauan sistem, dan standardisasi IT Support.",
+    searchPlaceholder: "Cari judul atau deskripsi proyek...",
+    allTech: "Semua",
+    emptyState: "Tidak ada proyek yang cocok dengan filter ini.",
+    noProjectsTitle: "Belum ada proyek yang ditampilkan",
+    noProjectsDescription: "Daftar studi kasus dan proyek akan segera ditambahkan.",
+    resetFilter: "Reset filter",
+    showingCount: "Menampilkan {count} proyek",
+  },
+  projectDetail: {
+    backToProjects: "Kembali ke daftar proyek",
+    roleLabel: "Peran",
+    yearLabel: "Tahun",
+    stackLabel: "Teknologi",
+    liveDemo: "Lihat Demo",
+    sourceCode: "Repositori",
+    galleryTitle: "Cuplikan Tampilan",
+    previousProject: "Proyek Sebelumnya",
+    nextProject: "Proyek Berikutnya",
+  },
+  aboutPage: {
+    title: "Tentang hanifisty",
+    subtitle: "Praktisi DevOps & IT Support yang mengutamakan stabilitas sistem, automasi, dan penyelesaian masalah yang cepat.",
+    locationLabel: "Lokasi",
+    focusLabel: "Fokus Utama",
+    experienceTitle: "Pengalaman & Perjalanan",
+    skillsTitle: "Keahlian Lengkap",
+  },
+  contactPage: {
+    title: "Hubungi Saya",
+    subtitle:
+      "Kirim pesan langsung melalui formulir di bawah atau hubungi lewat email dan kanal sosial yang tersedia.",
+    formTitle: "Kirim Pesan Langsung",
+    nameLabel: "Nama",
+    namePlaceholder: "Nama lengkap Anda",
+    emailLabel: "Email",
+    emailPlaceholder: "nama@domain.com",
+    messageLabel: "Pesan",
+    messagePlaceholder: "Ceritakan kebutuhan proyek atau topik diskusi Anda (min. 10 karakter)...",
+    submitButton: "Kirim Pesan",
+    submitting: "Mengirim...",
+    successMessage: "Terima kasih! Pesan Anda sudah terkirim dan akan segera saya balas.",
+    errorFallback: "Terjadi kendala saat mengirim pesan. Silakan coba lagi atau gunakan email langsung.",
+    directTitle: "Jalur Langsung",
+    directDescription: "Lebih nyaman mengirim email langsung? Klik tautan di bawah ini.",
+    socialsTitle: "Sosial Media",
+    socialsSoon: "Tautan sosial media akan segera ditambahkan.",
+  },
+  notFound: {
+    code: "404",
+    title: "Halaman Tidak Ditemukan",
+    description: "Halaman yang Anda tuju tidak tersedia atau sudah dipindahkan.",
+    backHome: "Kembali ke Beranda",
+    viewProjects: "Jelajahi Proyek",
+  },
+  footer: {
+    rights: "Hak cipta dilindungi.",
+    builtWith: "Dibangun dengan Next.js, TypeScript & Tailwind CSS.",
+  },
+};

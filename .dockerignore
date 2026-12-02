@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.env*
+!.env.example
+README.md
+PRD.md
+DEPLOY.md
+npm-debug.log*
