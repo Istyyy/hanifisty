@@ -11,6 +11,8 @@ services:
       - .env.production
     expose:
       - "3000"
+    networks:
+      - caddy_shared_net
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/api/health"]
       interval: 30s
@@ -27,11 +29,18 @@ services:
     ports:
       - "80:80"
       - "443:443"
+      - "443:443/udp"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - caddy_data:/data
       - caddy_config:/config
+    networks:
+      - caddy_shared_net
 
 volumes:
   caddy_data:
   caddy_config:
+
+networks:
+  caddy_shared_net:
+    external: true
